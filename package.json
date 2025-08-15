@@ -1,0 +1,19 @@
+{
+  "name": "gitlab-mr-autonext",
+  "private": true,
+  "type": "module",
+  "version": "0.0.0",
+  "description": "Automatically go to the next file when marking a file as viewed in GitLab Merge Requests with Single File mode active",
+  "main": "index.js",
+  "author": "Julien Zapata Duque",
+  "license": "UNLICENSED",
+  "scripts": {
+    "build": "vite build"
+  },
+  "packageManager": "pnpm@10.12.1",
+  "devDependencies": {
+    "@biomejs/biome": "2.2.0",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.2"
+  }
+}
